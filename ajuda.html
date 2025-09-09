@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Promon — Ofertas e Economia</title>
+  <link rel="stylesheet" href="css/Style.css" />
+</head>
+<body>
+  <a id="topo"></a>
+
+  <header class="header">
+    <div class="container header__row">
+        <div class="logo">
+          <a href="index.html" class="logo-link">
+            <img src="img/Promon_corte.png" width="100" class="logo_marca" alt="Logo Promon">
+            <span class="logo_texto">Promon</span>
+        </a>
+      </div>
+
+      <form class="busca" role="search" aria-label="Buscar ofertas">
+        <input id="q" name="q" type="search" placeholder="O que você procura..." />
+            <button type="submit" class="btn">Buscar</button>
+      </form>
+
+      <div class="header__actions">
+        <button class="location" aria-label="Selecionar localização">
+          <span class="location__pin" aria-hidden="true">📍</span>
+          <span class="location__text">Sua cidade</span>
+        </button>
+        <nav class="user-nav" aria-label="Acesso do usuário">
+          <a href="#" class="user-nav__link">Entrar</a>
+          <a href="#" class="user-nav__link">Cadastrar</a>
+          <a href="#" class="user-nav__link" aria-label="Carrinho">🛒</a>
+        </nav>
+      </div>
+    </div>
+
+    <nav class="nav" aria-label="Categorias"> <!--aqui estou criando o menu linkando para as outras páginas-->
+      <div class="container nav__row">
+        <a href="index.html" class="nav__link ">Destaques</a>
+        <a href="saudeefitness.html" class="nav__link">Saúde e Fitness</a>
+        <a href="comidasebebidas.html" class="nav__link">Comidas & Bebidas</a>
+        <a href="belezaespa.html" class="nav__link">Beleza & Spar</a>
+      </div>
+    </nav>
+  </header>
+
+   
+  <main class="container ajuda">
+  <h1>Central de Ajuda</h1>
+  <p>Preencha o formulário abaixo para enviar sua dúvida ou solicitação. Nossa equipe responderá o mais rápido possível.</p>
+
+  <form class="ajuda-form">
+    <label for="nome">Nome Completo</label>
+    <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+
+    <label for="email">E-mail</label>
+    <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+
+    <label for="assunto">Assunto</label>
+    <input type="text" id="assunto" name="assunto" placeholder="Digite o assunto" required>
+
+    <label for="mensagem">Descreva sua dúvida</label>
+    <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva aqui sua dúvida..." required></textarea>
+
+    <button type="submit" class="btn btn--primary">Enviar</button>
+  </form>
+
+  <section class="contato">
+    <h2>Outros meios de comunicação</h2>
+    <p>Email: <a href="mailto:contato@promon.com.br">contato@promon.com.br</a></p>
+    <p>Telefone: <a href="tel:+556140001234">(61) 4000-1234</a></p>
+    <p>SAC: <a href="tel:08007776060">0800 777 6060</a></p>
+  </section>
+</main>
+
+
+
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <section>
+        <h4>Sobre</h4>
+        <ul>
+          <li><a href="sobre.html">Conheça a Promon</a></li>
+        </ul>
+      </section>
+      <section>
+        <h4>Fale Conosco</h4>
+        <ul>
+          <li><a href="ajuda.html">Ajuda</a></li>
+          <li><a href="troca_reembolso.html">Trocas e reembolsos</a></li>
+        </ul>
+      </section>
+      <section>
+        <h4>Contatos</h4>
+         <footer>
+             <div class="contatos">
+                <p>Email: <a href="contato@promon.com.br">contato@promon.com.br</a></p>
+                <p>Telefone: <a href="tel:+556140001234">(61) 4000-1234</a></p>
+                <p>SAC: <a href="tel:08007776060"> 0800 777 6060</a></p>
+            </div>
+            <div class="voltar-topo">
+                <a href="#topo">↑ Voltar ao topo</a>
+            </div>
+        </footer>
+      </section>
+    </div>
+    <div class="footer__copy">
+      © 2025 Promon - Todos os direitos reservados. Imagens ilustrativas.
+    </div>
+  </footer>
+
+  <span class="sr-only" id="sr-instructions">Use Tab para navegar. Pressione Enter para abrir itens.</span>
+</body>
+</html>
